@@ -3,11 +3,48 @@
 <head>
   <meta charset="UTF-8">
   <title>Ant RTS Wiki</title>
-  <link rel="stylesheet" href="./assets/style.css">
 </head>
 <body>
 
 <header>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #0f0f0f;
+      color: #f2f2f2;
+    }
+    header {
+      background: #1c1c1c;
+      padding: 20px;
+      text-align: center;
+    }
+    nav a {
+      margin: 0 10px;
+      color: #8aff80;
+      text-decoration: none;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    main {
+      padding: 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+    .card {
+      background: #1a1a1a;
+      padding: 15px;
+      margin: 15px 0;
+      border-left: 4px solid #8aff80;
+      border-radius: 5px;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: gray;
+    }
+  </style>
   <h1>🐜 Ant RTS Wiki</h1>
   <nav>
     <a href="index.html">Inicio</a>

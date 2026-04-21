@@ -1,1 +1,0 @@
-console.log("Ant RTS Wiki loaded");
