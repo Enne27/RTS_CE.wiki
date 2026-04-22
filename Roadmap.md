@@ -2,10 +2,6 @@
 <html lang="es">
 <body>
 
-<header>
-  <h1>🗺️ Roadmap</h1>
-</header>
-
 <main>
 
   <section class="card">

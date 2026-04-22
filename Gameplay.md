@@ -5,9 +5,6 @@
   <title>Gameplay</title>
 </head>
 <body>
-<header>
-  <h1>🎮 Gameplay</h1>
-</header>
 
 <main>
 
