@@ -4,12 +4,6 @@
 
 <header>
   <h1>🗺️ Roadmap</h1>
-  <nav>
-    <a href="Home.md">Inicio</a>
-    <a href="Gameplay.md">Gameplay</a>
-    <a href="Units.md">Unidades</a>
-    <a href="Roadmap.md">Roadmap</a>
-  </nav>
 </header>
 
 <main>
