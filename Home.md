@@ -1,14 +1,12 @@
-<!DOCTYPE html>
 <html lang="es">
-<body style="font-family: Arial, sans-serif; margin: 0; background: #0f0f0f; color: #f2f2f2;">
-
-<header style="background: #1c1c1c; padding: 20px; text-align: center;">
+<body>
+<header>
   <h1>🐜 Ant RTS Wiki</h1>
   <nav>
-    <a href="index.html">Inicio</a>
-    <a href="gameplay.html">Gameplay</a>
-    <a href="units.html">Unidades</a>
-    <a href="roadmap.html">Roadmap</a>
+    <a href="Home.md">Inicio</a>
+    <a href="Gameplay.md">Gameplay</a>
+    <a href="Units.md">Unidades</a>
+    <a href="Roadmap.md">Roadmap</a>
   </nav>
 </header>
 
