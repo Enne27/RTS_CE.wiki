@@ -3,11 +3,6 @@
 <head>
   <meta charset="UTF-8">
   <title>Roadmap</title>
-  <link rel="stylesheet" href="./assets/style.css">
-</head>
-<body>
-
-<header>
   <style>
     body {
       font-family: Arial, sans-serif;
@@ -46,6 +41,10 @@
       color: gray;
     }
   </style>
+</head>
+<body>
+
+<header>
   <h1>🗺️ Roadmap</h1>
   <nav>
     <a href="index.html">Inicio</a>

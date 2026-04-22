@@ -3,11 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <title>Ant RTS Wiki</title>
-</head>
-<body>
-
-<header>
-  <style>
+    <style>
     body {
       font-family: Arial, sans-serif;
       margin: 0;
@@ -45,6 +41,10 @@
       color: gray;
     }
   </style>
+</head>
+<body>
+
+<header>
   <h1>🐜 Ant RTS Wiki</h1>
   <nav>
     <a href="index.html">Inicio</a>
