@@ -1,19 +1,23 @@
 body {
   font-family: Arial, sans-serif;
   margin: 0;
-  background: #0f0f0f;
-  color: #f2f2f2;
+  background: #CCE1DF;
+  color: #191E10;
 }
 
 header {
-  background: #1c1c1c;
+  background: #ABD2A3;
   padding: 20px;
   text-align: center;
+}
+header.sticky {
+  position: sticky;
+  top: 0;
 }
 
 nav a {
   margin: 0 10px;
-  color: #8aff80;
+  color: #16303B;
   text-decoration: none;
 }
 
@@ -28,10 +32,10 @@ main {
 }
 
 .card {
-  background: #1a1a1a;
+  background: #ABD2A3;
   padding: 15px;
   margin: 15px 0;
-  border-left: 4px solid #8aff80;
+  border-left: 4px solid #62773d;
   border-radius: 5px;
 }
 
