@@ -3,18 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <title>Ant RTS Wiki</title>
-    <style>
-    body {
-      font-family: Arial, sans-serif;
-      margin: 0;
-      background: #0f0f0f;
-      color: #f2f2f2;
-    }
-    header {
-      background: #1c1c1c;
-      padding: 20px;
-      text-align: center;
-    }
+  <style>
     nav a {
       margin: 0 10px;
       color: #8aff80;
@@ -42,9 +31,9 @@
     }
   </style>
 </head>
-<body>
+<body style="font-family: Arial, sans-serif; margin: 0; background: #0f0f0f; color: #f2f2f2;">
 
-<header>
+<header style="background: #1c1c1c; padding: 20px; text-align: center;">
   <h1>🐜 Ant RTS Wiki</h1>
   <nav>
     <a href="index.html">Inicio</a>
@@ -52,7 +41,7 @@
     <a href="units.html">Unidades</a>
     <a href="roadmap.html">Roadmap</a>
   </nav>
-</header>
+</header style="background: #1c1c1c; padding: 20px; text-align: center;">
 
 <main>
   <section class="card">
@@ -84,5 +73,5 @@
   <p>Ant RTS Wiki - Proyecto académico</p>
 </footer>
 
-</body>
+</body style="font-family: Arial, sans-serif; margin: 0; background: #0f0f0f; color: #f2f2f2;">
 </html>
