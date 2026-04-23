@@ -1,8 +1,6 @@
 <html lang="ca">
 <head>
   <meta charset="UTF-8">
-  <title>ANTLANTis Wiki</title>
-  <link rel="stylesheet" href="./assets/style.css">
   <link rel="icon" type="image/png" href="./assets/LOGO.png">
 </head>
 <body>
