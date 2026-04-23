@@ -7,12 +7,6 @@
 
 <header>
   <h1>🐜 ANTLANTis Wiki</h1>
-  <nav>
-    <a href="index.html">Inici</a>
-    <a href="gameplay.html">Jugabilitat</a>
-    <a href="units.html">Unitats</a>
-    <a href="roadmap.html">Full de ruta</a>
-  </nav>
 </header>
 
 <main>
