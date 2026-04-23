@@ -9,7 +9,12 @@ header {
   background: #ABD2A3;
   padding: 20px;
   text-align: center;
+  background-image: url("./Formigues.png");
+  background-position: left;
+  background-size:contain;
+  background-repeat: no-repeat;
 }
+
 header.sticky {
   position: sticky;
   top: 0;
@@ -26,9 +31,18 @@ nav a:hover {
 }
 
 main {
-  padding: 20px;
-  max-width: 900px;
-  margin: auto;
+  /* padding: 20px;
+  max-width: 900px; */
+  /* margin: auto; */
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+div {
+  display: flex;
+  justify-content: space-around;
+  flex-direction: column
 }
 
 .card {
