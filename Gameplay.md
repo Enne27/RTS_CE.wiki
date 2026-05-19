@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="ca">
 <head>
   <meta charset="UTF-8">
 </head>
@@ -8,8 +8,12 @@
 <main>
 
   <section class="card">
-    <h2>🏗️ Construcción</h2>
-    <p>Sistema de grid para crear túneles y cámaras dentro del hormiguero.</p>
+    <h2>🏗️ Construcció</h2>
+    <p>Sistema de grid per crear túnels y càmbres a dins del formiguer.</p>
+    <ul>
+      <li>Càmbra de la reina</li>
+    </ul>
+    
   </section>
 
   <section class="card">
