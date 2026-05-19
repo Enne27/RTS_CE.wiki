@@ -22,9 +22,8 @@
     <ul>
       <li>Soldado</li>
       <li>Berserker</li>
-      <li>Llança-àcid</li>
+      <li>Lanza-acido</li>
       <li>Kamikaze</li>
-      <li>Voladora</li>
       <li>Boja</li>
     </ul>
   </section>
