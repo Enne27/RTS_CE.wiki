@@ -2,7 +2,7 @@
 <html lang="ca">
 <head>
   <meta charset="UTF-8">
-  <title>Unitats</title>
+  <!--<title>Unitats</title>-->
   <link rel="stylesheet" href="./assets/style.css"> 
   <link rel="icon" type="image/png" href="./assets/LOGO.png">
 </head>
