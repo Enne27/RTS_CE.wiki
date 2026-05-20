@@ -11,12 +11,11 @@
     <h2>🏗️ Construcció</h2>
     <p>El sistema de construcció, té com a base una graella on es poden crear túnels y càmbres a dins del formiguer.</p>
     <ul>
-      <li><a href="CambraReina.md">Càmbra de la reina</a></li>
-      <li>Càmbra de la reina</li>
-      <li>Càmbra de farratge</li>
-      <li>Càmbra de cria</li>
-      <li>Magatzem</li>
-      <li>Túnel</li>
+      <li><a href="../Gameplay/Construccions/CambraReina.md">Càmbra de la reina</a></li>
+      <li><a href="../Gameplay/Construccions/CambraFarratge.md">Càmbra de farratge</a></li>
+      <li><a href="../Gameplay/Construccions/CambraCria.md">Càmbra de cria</a></li>
+      <li><a href="../Gameplay/Construccions/Magatzem.md">Magatzem</a></li>
+      <li><a href="../Gameplay/Construccions/Túnek.md">Túnel</a></li>
     </ul>
     
   </section>

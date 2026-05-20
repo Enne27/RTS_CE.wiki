@@ -10,7 +10,7 @@
 </header>
 
 <main>
-  <img src="./Assets/LOGO.png" width=300wm height=300hm alt="Logo de ANT">
+  <img src="../Assets/LOGO.png" width=300wm height=300hm alt="Logo de ANT">
   <div>
   <section class="card">
     <h2>🎮 Concepte del joc</h2>
