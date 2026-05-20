@@ -9,9 +9,14 @@
 
   <section class="card">
     <h2>🏗️ Construcció</h2>
-    <p>Sistema de grid per crear túnels y càmbres a dins del formiguer.</p>
+    <p>El sistema de construcció, té com a base una graella on es poden crear túnels y càmbres a dins del formiguer.</p>
     <ul>
+      <li><a href="CambraReina.md">Càmbra de la reina</a></li>
       <li>Càmbra de la reina</li>
+      <li>Càmbra de farratge</li>
+      <li>Càmbra de cria</li>
+      <li>Magatzem</li>
+      <li>Túnel</li>
     </ul>
     
   </section>
