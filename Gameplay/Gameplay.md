@@ -8,14 +8,14 @@
 <main>
 
   <section class="card">
-    <h2>🏗️ Construcció</h2>
+    <h2>🏗️ Construccions</h2>
     <p>El sistema de construcció, té com a base una graella on es poden crear túnels y càmbres a dins del formiguer.</p>
     <ul>
-      <li><a href="../Gameplay/Construccions/CambraReina.md">Càmbra de la reina</a></li>
-      <li><a href="../Gameplay/Construccions/CambraFarratge.md">Càmbra de farratge</a></li>
-      <li><a href="../Gameplay/Construccions/CambraCria.md">Càmbra de cria</a></li>
-      <li><a href="../Gameplay/Construccions/Magatzem.md">Magatzem</a></li>
-      <li><a href="../Gameplay/Construccions/Túnek.md">Túnel</a></li>
+      <li><a href="./Construccions/CambraReina.md">Càmbra de la reina</a></li>
+      <li><a href="./Construccions/CambraFarratge.md">Càmbra de farratge</a></li>
+      <li><a href="./Construccions/CambraCria.md">Càmbra de cria</a></li>
+      <li><a href="./Construccions/Magatzem.md">Magatzem</a></li>
+      <li><a href="./Construccions/Túnek.md">Túnel</a></li>
     </ul>
     
   </section>
@@ -24,22 +24,24 @@
     <h2>🍎 Recursos</h2>
     <ul>
       <li>Menjar</li>
-      <li>Freses (huevos)</li>
+      <li>Ous de formiga</li>
+      <li>Materials de construcció</li>
+      <li>Punts de millora</li>
     </ul>
   </section>
 
   <section class="card">
-    <h2>⚔️ Estados de guerra</h2>
+    <h2>⚔️ Sistema de guerra</h2>
     <ul>
       <li>Neutral</li>
-      <li>Tensión</li>
+      <li>Tensió</li>
       <li>Guerra</li>
     </ul>
   </section>
 
   <section class="card">
-    <h2>🧬 Evolución</h2>
-    <p>Ou → Larva → Pupa → Adulta → Reina</p>
+    <h2>🧬 Eres</h2>
+    <p>Brot → Niu → Colònia → Imperi</p>
   </section>
 
 </main>
