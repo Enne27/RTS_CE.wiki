@@ -11,11 +11,11 @@
     <h2>🏗️ Construccions</h2>
     <p>El sistema de construcció, té com a base una graella on es poden crear túnels y càmbres a dins del formiguer.</p>
     <ul>
-      <li><a href="https://github.com/Enne27/RTS_CE/wiki/CambraReina">Càmbra de la reina</a></li>
-      <li><a href="https://github.com/Enne27/RTS_CE/wiki/CambraFarratge">Càmbra de farratge</a></li>
-      <li><a href="https://github.com/Enne27/RTS_CE/wiki/CambraCria">Càmbra de cria</a></li>
-      <li><a href="https://github.com/Enne27/RTS_CE/wiki/Magatzem">Magatzem</a></li>
-      <li><a href="https://github.com/Enne27/RTS_CE/wiki/Tunel">Túnel</a></li>
+      <li><a href="https://github.com/Enne27/RTS_CE/wiki/Cambra-de-la-Reina">Càmbra de la reina</a></li>
+      <li><a href="https://github.com/Enne27/RTS_CE/wiki/Cambra-de-Farratge">Càmbra de farratge</a></li>
+      <li><a href="https://github.com/Enne27/RTS_CE/wiki/Cambra-de-Cria">Càmbra de cria</a></li>
+      <li><a href="https://github.com/Enne27/RTS_CE/wiki/Cambra-d'Emmgatzematge">Cambra d'emmagatzematge</a></li>
+      <li><a href="https://github.com/Enne27/RTS_CE/wiki/Túnel">Túnel</a></li>
     </ul>
     
   </section>
