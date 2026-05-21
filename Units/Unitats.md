@@ -8,16 +8,6 @@
 </head>
 <body>
 
-<header>
-  <h1>🐜 Unitats</h1>
-  <nav>
-    <a href="../Home/Home.md">Inici</a>
-    <a href="../Gameplay/Gameplay.md">Jugabilitat</a>
-    <a href="../Units/Units.md">Unitats</a>
-    <a href="../Roadmap/Roadmap.md">Full de ruta</a>
-  </nav>
-</header>
-
 <main>
 <div>
   <section class="card">
