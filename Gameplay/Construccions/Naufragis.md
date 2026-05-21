@@ -1,3 +1,3 @@
 <h2>⚓ Descripció</h2>
-    <p>La principal estructura per a recollir materials de construcció i menjar, amb l'objectiu de fer créixer el formiguer</p>
+    <p>La principal estructura per a recollir materials de construcció i menjar, amb l'objectiu de fer créixer el formiguer, per recol·lectar aquests recursos, s'han d'enviar formigues exploradores, ja que aquestes són les úniques que compten amb un inventari que els permeti carregar amb ells.</p>
     <img src="https://github.com/Enne27/RTS_CE/blob/main/Wiki/Shipwreck.png" width=600wm height=600hm alt="Naufragi">
