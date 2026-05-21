@@ -2,7 +2,7 @@
 <html lang="ca">
 <head>
   <meta charset="UTF-8">
-  <title>Exploradora</title>
+  <!--<title>Exploradora</title>-->
   <link rel="stylesheet" href="../../Assets/style.css"> 
   <link rel="icon" type="image/png" href="../../Assets/LOGO.png">
 </head>
