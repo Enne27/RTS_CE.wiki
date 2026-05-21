@@ -13,4 +13,3 @@
     </ul>
 
 <h2>🧬 Arbre de millores</h2>
-    <p>Brot → Niu → Colònia → Imperi</p>
