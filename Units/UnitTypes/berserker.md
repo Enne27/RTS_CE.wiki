@@ -1,6 +1,6 @@
 <body>
     <section class="card-unitat">
-    <h1>⚔️Soldat</h1>
+    <h1>🪓Berserker</h1>
     <p class="descripcio">
         La formiga Berserker és una unitat de combat més resistent fisicament especialitzada en la
         defensa i el combat cos a cos. És un tanc vivent gràcies a
@@ -19,7 +19,7 @@
       <li>🏹 Abast: 1</li>
     </ul>
   </section>
-  <h2>Característiques especials</h2>
+  <h2>🌟 Característiques especials</h2>
     <p>
       Quan la unitat és atacada amb àcid, la seva armadura es redueix al -20% en comptes del 70%, fent-la més debil davant aquest tipus d’atacs.
     </p>
