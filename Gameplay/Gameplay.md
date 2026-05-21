@@ -6,12 +6,12 @@
     </ul>
   
   <h2>🍎 Recursos</h2>
-    <p>Al joc, el jugaador compta amb 4 recursos básics.</p>
+    <p>Al joc, el jugador compta amb 4 recursos bàsics.</p>
     <ul>
       <li><strong>Menjar:</strong> Es troba explorant naufragis, el recol·lecten les formigues exploradores i, s'utilitza en conjunció amb els ous per produir formigues de tots els tipus.</li>
-      <li><strong>Materials de construcció:</strong> Es troba explorant naufragis, el recol·lecten les formigues exploradores i, s'utilitza per construir i millorar cambres al formiguer</li>
-      <li><strong>Ous de formiga:</strong> Es produeixen la càmbra de la reina i, serveixen per a crear formigues, construir i millorar les construccions del formiguer.</li>
-      <li><strong>Punts de millora:</strong> Són una recompensa per avançar d'era i, serveixen per a millorar les habilitats del arbre de millora</li>
+      <li><strong>Materials de construcció:</strong> Es troba explorant naufragis, el recol·lecten les formigues exploradores i, es fa servir per construir i millorar cambres al formiguer.</li>
+      <li><strong>Ous de formiga:</strong> Es produeixen la cambra de la reina i, serveixen per a crear formigues, construir i millorar les construccions del formiguer.</li>
+      <li><strong>Punts de millora:</strong> Són una recompensa per avançar d'era i, serveixen per a millorar les habilitats de l'arbre de millora.</li>
     </ul>
 
   <h2>⚔️ Sistema de guerra</h2>
