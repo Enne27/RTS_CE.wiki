@@ -1,7 +1,8 @@
 - [[Home]]
 - [[Gameplay]]
-  - [Construccions](https://github.com/Enne27/RTS_CE/wiki/Gameplay#%EF%B8%8F-construcci%C3%B3)
+  - [Estructures](https://github.com/Enne27/RTS_CE/wiki/Gameplay#%EF%B8%8F-estructures)
   - [Recursos](https://github.com/Enne27/RTS_CE/wiki/Gameplay#-recursos)
-  - [Etapes](https://github.com/Enne27/RTS_CE/wiki/Gameplay#-evoluci%C3%B3n)
+  - [Sistema de guerra](https://github.com/Enne27/RTS_CE/wiki/Gameplay#%EF%B8%8F-sistema-de-guerra)
+  - [Boira de guerra](https://github.com/Enne27/RTS_CE/wiki/Gameplay#-boira-de-guerra)
 - [[Units]]
 - [[Roadmap]]
