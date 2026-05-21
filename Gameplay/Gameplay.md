@@ -1,8 +1,8 @@
   <h2>🏗️ Estructures</h2>
     <p>El mapa compta amb un ampli repertori d'estructures, però les més importants són aquestes que tenen interaccions amb el jugador.</p>
     <ul>
-      <li><a href="https://github.com/Enne27/RTS_CE/wiki/Cambra-de-la-Reina">Els formiguers</a></li>
-      <li><a href="https://github.com/Enne27/RTS_CE/wiki/Cambra-de-Farratge">Els naufragis</a></li>
+      <li><a href="https://github.com/Enne27/RTS_CE/wiki/Formiguer">Els formiguers</a></li>
+      <li><a href="https://github.com/Enne27/RTS_CE/wiki/Naufragis">Els naufragis</a></li>
     </ul>
   
   <h2>🍎 Recursos</h2>
