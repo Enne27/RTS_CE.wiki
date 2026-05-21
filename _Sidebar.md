@@ -5,4 +5,3 @@
   - [Sistema de guerra](https://github.com/Enne27/RTS_CE/wiki/Gameplay#%EF%B8%8F-sistema-de-guerra)
   - [Boira de guerra](https://github.com/Enne27/RTS_CE/wiki/Gameplay#-boira-de-guerra)
 - [[Unitats]]
-- [[Roadmap]]
