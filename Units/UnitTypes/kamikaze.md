@@ -1,7 +1,6 @@
 <body>
     <section class="card-unitat">
     <h1>💥 Kamikaze</h1>
-
     <p class="descripcio">
         La formiga Kamikaze és una unitat extremadament agressiva
         especialitzada en els atacs suïcides. Tot i tenir poca resistència,
@@ -11,9 +10,7 @@
         naturalesa sacrificable la converteix en una arma devastadora en
         moments crítics de la batalla.
     </p>
-
     <h2>📊 Estadístiques</h2>
-
     <ul class="stats">
       <li><strong>❤️ HP: 11</strong></li>
       <li><strong>⚡ Velocitat: 13</strong></li>
@@ -23,9 +20,7 @@
       <li>🏹 Abast: 1</li>
     </ul>
   </section>
-
   <h2>🌟 Característiques especials</h2>
-
   <p>
     Quan la seva vida es 10% o inferior, explota provocant dany d’àrea als enemics propers.
   </p>

@@ -1,7 +1,6 @@
 <body>
     <section class="card-unitat">
     <h1>😵‍💫 Boja</h1>
-
     <p class="descripcio">
         La formiga Boja és una unitat ràpida i imprevisible especialitzada
         en el combat agressiu. Destaca per la seva elevada mobilitat i la
@@ -10,9 +9,7 @@
         caòtic la converteixen en una amenaça difícil de controlar dins del
         camp de batalla.
     </p>
-
     <h2>📊 Estadístiques</h2>
-
     <ul class="stats">
       <li><strong>❤️ HP: 17</strong></li>
       <li><strong>⚡ Velocitat: 17</strong></li>
