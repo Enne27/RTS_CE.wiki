@@ -1,5 +1,5 @@
-- Home
-- [[Gameplay]] = (https://github.com/Enne27/RTS_CE/wiki)
-  - [[Buildings]]
+- [[Home]]
+- [[Gameplay]]
+  - [[Construccions]]
 - [[Units]]
 - [[Roadmap]]
