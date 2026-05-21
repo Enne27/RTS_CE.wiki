@@ -14,7 +14,7 @@
       <li><a href="https://github.com/Enne27/RTS_CE/wiki/Cambra-de-la-Reina">Càmbra de la reina</a></li>
       <li><a href="https://github.com/Enne27/RTS_CE/wiki/Cambra-de-Farratge">Càmbra de farratge</a></li>
       <li><a href="https://github.com/Enne27/RTS_CE/wiki/Cambra-de-Cria">Càmbra de cria</a></li>
-      <li><a href="https://github.com/Enne27/RTS_CE/wiki/Cambra-d'Emmgatzematge">Cambra d'emmagatzematge</a></li>
+      <li><a href="https://github.com/Enne27/RTS_CE/wiki/Cambra-d'Emmagatzematge">Cambra d'emmagatzematge</a></li>
       <li><a href="https://github.com/Enne27/RTS_CE/wiki/Túnel">Túnel</a></li>
     </ul>
     
