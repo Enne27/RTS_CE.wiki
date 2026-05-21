@@ -28,6 +28,6 @@
   </section>
   <h2>Característiques especials</h2>
     <p>
-      Quan la unitat és atacada amb àcid, la seva armadura es aumneta al 50% en comptes del 40%, fent-la més resistent davant aquest tipus d’atacs.
+      Quan la unitat és atacada amb àcid, la seva armadura es augmenta al 50% en comptes del 40%, fent-la més resistent davant aquest tipus d’atacs.
     </p>
 </body>
