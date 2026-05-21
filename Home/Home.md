@@ -1,7 +1,6 @@
 <html lang="ca">
 <head>
   <meta charset="UTF-8">
-  <link rel="icon" type="image/png" href="https://raw.githubusercontent.com/Enne27/RTS_CE/refs/heads/main/Wiki/LOGO.png">
 </head>
 <body>
 
