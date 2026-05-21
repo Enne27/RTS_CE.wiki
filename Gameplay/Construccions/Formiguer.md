@@ -1,3 +1,5 @@
+<h2>🧬 Descripció</h2>
+    <p>L'estrucura bàsica, on el  jugador i la IA enemiga, estructuren la seva estratègia i gestionen les diferents càmbres i sistemes per alçar-se amb la victòria</p>
 
 <h2>🧬 Eres</h2>
     <p>Brot → Niu → Colònia → Imperi</p>
