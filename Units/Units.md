@@ -31,12 +31,12 @@
   <section class="card">
     <h2>⚔️ Militars</h2>
     <ul>
-      <li><a href="https://github.com/Enne27/RTS_CE/Units/UnitTypes/exploradora.md">Exploradora</a></li>
-      <li><a href="https://github.com/Enne27/RTS_CE/Units/UnitTypes/soldat.md">Soldat</a></li>
-      <li><a href="https://github.com/Enne27/RTS_CE/Units/UnitTypes/berserker.md">Berserker</a></li>
-      <li><a href="https://github.com/Enne27/RTS_CE/Units/UnitTypes/llan%C3%A7aacid.md">Llança-àcid</a></li>
-      <li><a href="https://github.com/Enne27/RTS_CE/Units/UnitTypes/kamikaze.md">Kamikaze</a></li>
-      <li><a href="https://github.com/Enne27/RTS_CE/Units/UnitTypes/boja.md">Boja</a></li>
+      <li><a href="https://github.com/Enne27/RTS_CE/Units/UnitTypes/exploradora">Exploradora</a></li>
+      <li><a href="../Units/UnitTypes/soldat.md">Soldat</a></li>
+      <li><a href="../Units/UnitTypes/berserker.md">Berserker</a></li>
+      <li><a href="../Units/UnitTypes/llançaacid.md">Llança-àcid</a></li>
+      <li><a href="../Units/UnitTypes/kamikaze.md">Kamikaze</a></li>
+      <li><a href="../Units/UnitTypes/boja.md">Boja</a></li>
     </ul>
   </section> 
 </div>
