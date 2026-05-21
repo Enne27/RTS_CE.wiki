@@ -31,7 +31,7 @@
   <section class="card">
     <h2>⚔️ Militars</h2>
     <ul>
-      <li><a href="https://github.com/Enne27/RTS_CE/Units/UnitTypes/exploradora">Exploradora</a></li>
+      <li><a href="https://github.com/Enne27/RTS_CE/wiki/exploradora">Exploradora</a></li>
       <li><a href="../Units/UnitTypes/soldat.md">Soldat</a></li>
       <li><a href="../Units/UnitTypes/berserker.md">Berserker</a></li>
       <li><a href="../Units/UnitTypes/llançaacid.md">Llança-àcid</a></li>
