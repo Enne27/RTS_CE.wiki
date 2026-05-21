@@ -8,10 +8,10 @@
   <h2>🍎 Recursos</h2>
     <p>Al joc, el jugaador compta amb 4 recursos básics.</p>
     <ul>
-      <li>Menjar: Es troba explorant naufragis, el recol·lecten les formigues exploradores i, s'utilitza en conjunció amb els ous per produïr formigues de tots els tipus</li>
-      <li>Materials de construcció: Es troba explorant naufragis, el recol·lecten les formigues exploradores i, s'utilitza per construir i millorar cambres al formiguer</li>
-      <li>Ous de formiga: Es produeixen la càmbra de la reina i, serveixen per a crear formigues, construir i millorar les construccions del formiguer.</li>
-      <li>Punts de millora: Són una recompensa per avançar d'era i, serveixen per a millorar les habilitats del arbre de millora</li>
+      <li><strong>Menjar:</strong> Es troba explorant naufragis, el recol·lecten les formigues exploradores i, s'utilitza en conjunció amb els ous per produir formigues de tots els tipus.</li>
+      <li><strong>Materials de construcció:</strong> Es troba explorant naufragis, el recol·lecten les formigues exploradores i, s'utilitza per construir i millorar cambres al formiguer</li>
+      <li><strong>Ous de formiga:</strong> Es produeixen la càmbra de la reina i, serveixen per a crear formigues, construir i millorar les construccions del formiguer.</li>
+      <li><strong>Punts de millora:</strong> Són una recompensa per avançar d'era i, serveixen per a millorar les habilitats del arbre de millora</li>
     </ul>
 
   <h2>⚔️ Sistema de guerra</h2>
@@ -23,4 +23,4 @@
     </ul>
 
   <h2>🌄 Boira de guerra</h2>
-    <p>La principal motivació del jugador per explorar el mapa  es trobar i recol·lectar recursos per fer crèixer el seu imperi, amb l'objectiu de lluitar contra el formiguer enemic. Per fer que el jugador, explori el mapa, aquest compta amb una boira densa que no deixa veure el terreny, la qual es dissipa quan una formiga la creua. Això força al jugador a fer servir les seves formigues per anar revelant el mapa.</p>
+    <p>La principal motivació del jugador per explorar el mapa és trobar i recol·lectar recursos per fer créixer el seu imperi, amb l'objectiu de lluitar contra el formiguer enemic. Per fer que el jugador, explori el mapa, aquest compta amb una boira densa que no deixa veure el terreny, la qual es dissipa quan una formiga la creua. Això força al jugador a fer servir les seves formigues per anar revelant el mapa.</p>

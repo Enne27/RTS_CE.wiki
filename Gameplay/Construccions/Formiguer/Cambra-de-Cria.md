@@ -1,5 +1,5 @@
   <h2>🚀 Descripció</h2>
-    <p>Aquesta cambra és on pots crear formigues per explorar, construir, i lluitar</p>
+    <p>Aquesta cambra és on pots crear formigues per explorar, construir, i lluitar.</p>
   
   <h2>📊 Estadístiques Bàsiques</h2>
     <p><strong>🥚Preu de construcció:</strong> 50 ous, 5 materials</p>

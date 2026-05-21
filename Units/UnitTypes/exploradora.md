@@ -10,7 +10,7 @@
     <section class="card-unitat">
     <h1>🧭 Exploradora</h1>
     <p class="descripcio">
-      La Exploradora és una unitat ràpida i lleugera especialitzada en la
+      L'Exploradora és una unitat ràpida i lleugera especialitzada en la
       recol·lecció de recursos. Pot obtenir menjar i materials de construcció
       des dels punts de recol·lecció del mapa mentre explora el territori.
       Tot i no tenir gaire resistència en combat, la seva velocitat la fa

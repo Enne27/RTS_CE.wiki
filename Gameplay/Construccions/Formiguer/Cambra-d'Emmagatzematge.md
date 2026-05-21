@@ -1,5 +1,5 @@
   <h2>🚀 Descripció</h2>
-    <p>Aquesta cambra és on pots emmagatzemar el menjar i materials que deixen les formigues a la càmbra de farratge, a més, produeix menjar cada poc temps</p>
+    <p>Aquesta cambra és on pots emmagatzemar el menjar i materials que deixen les formigues a la cambra de farratge, a més, produeix menjar cada poc temps.</p>
   
   <h2>📊 Estadístiques Bàsiques</h2>
     <p><strong>🥚Preu de construcció:</strong> 50 ous, 5 materials</p>

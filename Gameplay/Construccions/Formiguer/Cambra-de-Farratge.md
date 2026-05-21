@@ -1,5 +1,5 @@
   <h2>🚀 Descripció</h2>
-    <p>Aquesta cambra és on les teves <a href="https://github.com/Enne27/RTS_CE/wiki/Exploradora">formigues exploradores</a> depositen el <a href="">menjar</a> i els <a href="https://github.com/Enne27/RTS_CE/wiki/Gameplay#-recursos">materials de construcció</a> que hagin trobat als <a href="">naufragis</a>. Les <a href="">formigues obreres</a> dins del <a href="">formiguer</a> reculliràn els <a href="https://github.com/Enne27/RTS_CE/wiki/Gameplay#-recursos">recursos</a> d'aqui, i els mouràn a la <a href="https://github.com/Enne27/RTS_CE/wiki/Cambra-d'Emmagatzematge">cambra d'emmagatzematge</a></p>
+    <p>Aquesta cambra és on les teves <a href="https://github.com/Enne27/RTS_CE/wiki/Exploradora">formigues exploradores</a> dipositen el <a href="">menjar</a> i els <a href="https://github.com/Enne27/RTS_CE/wiki/Gameplay#-recursos">materials de construcció</a> que hagin trobat als <a href="">naufragis</a>. Les <a href="">formigues obreres</a> dins del <a href="">formiguer</a> reculliran els <a href="https://github.com/Enne27/RTS_CE/wiki/Gameplay#-recursos">recursos</a> d'aquí, i els mouran a la <a href="https://github.com/Enne27/RTS_CE/wiki/Cambra-d'Emmagatzematge">cambra d'emmagatzematge.</a></p>
   
   <h2>📊 Estadístiques Bàsiques</h2>
     <p><strong>🥚Preu de construcció:</strong> 0 Hv</p>

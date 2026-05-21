@@ -1,25 +1,8 @@
-<!DOCTYPE html>
-<html lang="ca">
-  <header>
+  <h2>🚀 Descripció</h2>
+    <p>És la cambra més bàsica del formiguer, serveix per a connectar les cambres i així fer camins per que les formigues obreres, aconsegueixin completar els seus objectius, com moure materials i menjar, o construir i millorar les diferents cambres del formiguer.</p>
   
-  </header>
-  <body>
-    <main>
-      <section class="card">
-        <h2>📦 Estadístiques Bàsiques</h2>
-      </section>
-      <section class="card">
-        <h2>🧪 Prototipo</h2>
-        <p>13/04/2026 - Sistema base del juego</p>
-      </section>
-      <section class="card">
-        <h2>🚀 Pre-release</h2>
-        <p>27/04/2026 - Sistemas completos y UI</p>
-      </section>
-        <section class="card">
-          <h2>🏁 Release</h2>
-          <p>11/05/2026 - Balance final y optimización</p>
-        </section>
-    </main>
-  </body style="font-family: Arial, sans-serif; margin: 0; background: #0f0f0f; color: #f2f2f2;">
-</html>
+  <h2>📊 Estadístiques Bàsiques</h2>
+    <p><strong>🥚Preu de construcció:</strong> 0 ous</p>
+    <p><strong>🧭Temps requerit per a construir-se:</strong> 0 s</p>
+    <p><strong>🔝Quantitat màxima:</strong> Sense límit</p>
+    <p><strong>🔨Es construeix automàticament?:</strong> No</p>
