@@ -1,7 +1,7 @@
 - [[Home]]
 - [[Gameplay]]
   - [Construccions](https://github.com/Enne27/RTS_CE/wiki/Gameplay#%EF%B8%8F-construcci%C3%B3)
-  - [Recursos](https://github.com/Enne27/RTS_CE/wiki/Gameplay#%EF%B8%8F-construcci%C3%B3)
-  - [Etapes](https://github.com/Enne27/RTS_CE/wiki/Gameplay#%EF%B8%8F-construcci%C3%B3)
+  - [Recursos](https://github.com/Enne27/RTS_CE/wiki/Gameplay#-recursos)
+  - [Etapes](https://github.com/Enne27/RTS_CE/wiki/Gameplay#-evoluci%C3%B3n)
 - [[Units]]
 - [[Roadmap]]
